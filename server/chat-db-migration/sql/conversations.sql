@@ -1,0 +1,4 @@
+CREATE TABLE conversations (
+    id SERIAL PRIMARY KEY,
+    createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
